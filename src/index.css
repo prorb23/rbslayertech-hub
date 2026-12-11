@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #100e12;
+  color: #f8f6f2;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+.ambient-glow {
+  background: radial-gradient(
+      600px circle at 18% 12%,
+      rgba(226, 184, 135, 0.09),
+      transparent 55%
+    ),
+    radial-gradient(
+      520px circle at 85% 22%,
+      rgba(139, 92, 146, 0.08),
+      transparent 55%
+    );
+}
